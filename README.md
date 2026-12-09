@@ -6,7 +6,7 @@
 
 <a href="https://github.com/MakeyST/MakeyStar-releases/releases/latest"><img src="https://img.shields.io/github/v/release/MakeyST/MakeyStar-releases?style=for-the-badge&color=E8C27A&label=version" alt="Версия"></a>
 <a href="https://github.com/MakeyST/MakeyStar-releases/releases"><img src="https://img.shields.io/github/downloads/MakeyST/MakeyStar-releases/total?style=for-the-badge&color=C9A877&label=downloads" alt="Скачивания"></a>
-<a href="https://www.virustotal.com/gui/file/23b5b775c07cc9e183fe7184df3d821ce9d1ea46c6212f707db2ea999034cff9?nocache=1"><img src="https://img.shields.io/badge/VirusTotal-checked-5BE39A?style=for-the-badge&logo=virustotal&logoColor=white" alt="VirusTotal"></a>
+<a href="https://www.virustotal.com/gui/file/056a361c0120c9a25a6a6a0348165179bda17cc7b4f27979f6a7e177762394af"><img src="https://img.shields.io/badge/VirusTotal-report-A3AAB8?style=for-the-badge&logo=virustotal&logoColor=white" alt="VirusTotal"></a>
 <a href="https://t.me/+vHof0DrTv8thYTky"><img src="https://img.shields.io/badge/Telegram-канал-2AABEE?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram-канал"></a>
 <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?style=for-the-badge&logo=windows11&logoColor=white" alt="Windows 10 | 11">
 <img src="https://img.shields.io/badge/macOS-13%2B-A3AAB8?style=for-the-badge&logo=apple&logoColor=white" alt="macOS 13+">
@@ -15,9 +15,9 @@
 <br><br>
 
 <a href="https://github.com/MakeyST/MakeyStar-releases/releases/latest/download/MakeyStar.exe"><img src="https://img.shields.io/badge/DOWNLOAD-MakeyStar.exe-8B6CFF?style=for-the-badge&logo=windows&logoColor=white" height="44" alt="Скачать MakeyStar.exe для Windows"></a>
-<a href="https://github.com/MakeyST/MakeyStar-releases/releases/download/v4.1.0/MakeyStar.dmg"><img src="https://img.shields.io/badge/DOWNLOAD-MakeyStar.dmg-3A3F4A?style=for-the-badge&logo=apple&logoColor=white" height="44" alt="Скачать MakeyStar.dmg для macOS"></a>
+<a href="https://github.com/MakeyST/MakeyStar-releases/releases/download/v5.0.0/MakeyStar.dmg"><img src="https://img.shields.io/badge/DOWNLOAD-MakeyStar.dmg-3A3F4A?style=for-the-badge&logo=apple&logoColor=white" height="44" alt="Скачать MakeyStar.dmg для macOS"></a>
 
-**[Скачать для Windows](https://github.com/MakeyST/MakeyStar-releases/releases/latest/download/MakeyStar.exe)** · **[Скачать для Mac](https://github.com/MakeyST/MakeyStar-releases/releases/download/v4.1.0/MakeyStar.dmg)** ([как ставить](#mac)) · [Все выпуски](https://github.com/MakeyST/MakeyStar-releases/releases) · [Что нового](https://github.com/MakeyST/MakeyStar-releases/releases/latest) · [Telegram-канал](https://t.me/+vHof0DrTv8thYTky)
+**[Скачать для Windows](https://github.com/MakeyST/MakeyStar-releases/releases/latest/download/MakeyStar.exe)** · **[Скачать для Mac](https://github.com/MakeyST/MakeyStar-releases/releases/download/v5.0.0/MakeyStar.dmg)** ([как ставить](#mac)) · [Все выпуски](https://github.com/MakeyST/MakeyStar-releases/releases) · [Что нового](https://github.com/MakeyST/MakeyStar-releases/releases/latest) · [Telegram-канал](https://t.me/+vHof0DrTv8thYTky)
 
 Бесплатная программа для **Windows и macOS**, которая возвращает нормальную работу **Discord, YouTube, сайтов и онлайн-игр**,
 когда провайдер замедляет или режет соединение. Один файл — всё скачивает, настраивает и обновляет сам.
@@ -33,17 +33,16 @@
 > Подробнее — в разделе [«Права автора и защита от копий»](#rights).
 
 <a id="new"></a>
-<img src="assets/h-new.svg" width="100%" alt="Что нового в 4.6">
+<img src="assets/h-new.svg" width="100%" alt="Что нового в 5.0">
 
-<img src="assets/whatsnew.svg" width="100%" alt="Быстрые обновления · проверки не ослабли">
+<img src="assets/whatsnew.svg" width="100%" alt="Flowseal 2 и выбор версии">
 
-- **Обновления качаются быстрее.** Раньше новая версия скачивалась только с одного адреса GitHub, и у некоторых провайдеров он отдаёт совсем медленно: файл на 73 МБ мог идти больше часа. Теперь MakeyStar первые секунды меряет скорость: если GitHub еле ползёт, тот же файл качается через зеркало — у автора это 56 КБ/с против 10 МБ/с, то есть минуты вместо часа. В окне обновления написано, откуда идёт загрузка.
-- **Подменить обновление по-прежнему нельзя.** Файл в любом случае сверяется по SHA-256 из релиза и по подписи издателя; зеркало — только дорога, а не источник доверия.
-- **В 4.5.0 было:** «Скрыть WinDivert от игр» (Beta), четыре последних события на главной, фикс падения по кнопке.
-- Ваши настройки, профили, стратегии и игры после обновления остаются как были. Полный список — в [описании выпуска](https://github.com/MakeyST/MakeyStar-releases/releases/latest).
+- **Flowseal 2.x и 1.10.2.** Переключайте версии на главной. Новую ветку сначала нужно скачать в разделе «Обновления»; для неё MakeyStar использует совместимые движок и стратегии.
+- **Обновления 2.x.** Приложение проверяет последний выпуск Flowseal и не предлагает повторно уже установленную версию. Версия 1.10.2 остаётся доступной для тех, кто предпочитает её использовать.
+- **Steam и WinDivert.** Перед запуском Steam из раздела игр можно выбрать скрытие WinDivert; уведомление отключается в настройках. Обычные внешние ярлыки Steam не изменяются.
+- **Настройки и свои стратегии сохраняются.** Перед обновлением MakeyStar делает резервную копию настроек; при переключении версий личные списки, профили и стратегии остаются доступны.
 
-> **Про Mac.** Сборка для macOS не менялась: качайте `MakeyStar.dmg` из выпуска 4.1.0 — ссылка в начале страницы
-> и в разделе [MakeyStar для Mac](#mac). Правки 4.6.0 касаются Windows-части.
+> **Про Mac.** Изменения 5.0.0 относятся к Windows. Для macOS приложена прежняя сборка 1.1.0 из выпуска 4.1.0; она поддерживает Discord и YouTube.
 
 <a href="https://t.me/+vHof0DrTv8thYTky"><img src="assets/telegram.svg" width="100%" alt="Наш Telegram-канал: обновления, советы и полезная информация о MakeyStar — подписаться"></a>
 
@@ -93,7 +92,7 @@
 
 | Шаг | Что сделать |
 |:---:|---|
-| **1** | [Скачайте `MakeyStar.dmg`](https://github.com/MakeyST/MakeyStar-releases/releases/download/v4.1.0/MakeyStar.dmg) |
+| **1** | [Скачайте `MakeyStar.dmg`](https://github.com/MakeyST/MakeyStar-releases/releases/download/v5.0.0/MakeyStar.dmg) |
 | **2** | Откройте файл двойным щелчком и перетащите **MakeyStar** в папку «Программы» |
 | **3** | **Первый запуск — правой кнопкой по MakeyStar → «Открыть» → ещё раз «Открыть»** (обычный двойной щелчок macOS не пустит, см. ниже) |
 | **4** | Введите пароль Mac, когда попросят: он нужен один раз, чтобы поставить движок обхода |
@@ -148,7 +147,7 @@ MakeyStar бесплатный, потому что стоит на открыт
 <h3><img src="assets/i-unlock.svg" width="44" align="absmiddle" alt="">&nbsp; Обход блокировок</h3>
 
 - Discord (сообщения, голос, картинки), YouTube, сайты.
-- Движок [zapret](https://github.com/bol-van/zapret) + все стратегии [Flowseal](https://github.com/Flowseal/zapret-discord-youtube), обновляются сами.
+- Движок [zapret](https://github.com/bol-van/zapret) и стратегии [Flowseal](https://github.com/Flowseal/zapret-discord-youtube): доступна проверка обновлений ветки 2.x; 1.10.2 сохраняется для выбора.
 - **Один exe**, ничего ставить не нужно.
 - **Автозапуск в трее** без постоянных запросов UAC.
 - **Работает вместе с VPN** — не ломает туннель, а если после выключения VPN в Wi‑Fi остался его DNS, MakeyStar это заметит и предложит «Исправить».
@@ -301,9 +300,9 @@ MakeyStar бесплатный, потому что стоит на открыт
 <img src="assets/i-shield.svg" width="64" alt=""><br>
 
 **VirusTotal**<br>
-Файл проверен десятками антивирусов.<br>
-**[Открыть отчёт VirusTotal](https://www.virustotal.com/gui/file/23b5b775c07cc9e183fe7184df3d821ce9d1ea46c6212f707db2ea999034cff9?nocache=1)**<br>
-<sub>отчёт для версии 4.6.0 — загружен 07.11.2026: 67 антивирусов без замечаний, угроз не найдено</sub>
+Проверка файла выпуска в VirusTotal.<br>
+**[Открыть отчёт VirusTotal](https://www.virustotal.com/gui/file/056a361c0120c9a25a6a6a0348165179bda17cc7b4f27979f6a7e177762394af)**<br>
+<sub>Отчёт версии 5.0.0 может появиться позднее.</sub>
 
 </td>
 <td width="33%" valign="top" align="center">
@@ -480,7 +479,7 @@ MakeyStar предоставляется «как есть», бесплатно
 <summary><b>А на Mac работает?</b></summary>
 <br>
 
-Да. Сборка для Mac лежит в выпуске 4.1.0 (`MakeyStar.dmg`) и с тех пор не менялась — правки 4.6.0 касаются Windows-части. Качайте её по ссылке выше; это та же актуальная mac-версия 1.1.0. Начиная с 4.1.0 в выпуске есть `MakeyStar.dmg` — обход **Discord и YouTube** для macOS 13 и новее.
+Да. Сборка для Mac (`MakeyStar.dmg`) не менялась с выпуска 4.1.0 — правки 5.0.0 касаются Windows-части. Качайте её по ссылке выше; это та же актуальная mac-версия 1.1.0. Начиная с 4.1.0 в выпуске есть `MakeyStar.dmg` — обход **Discord и YouTube** для macOS 13 и новее.
 Установка и важное про первый запуск — в разделе <a href="#mac">MakeyStar для Mac</a>. Игры, рентген сети
 и раздача на приставку есть только в версии для Windows: в macOS нет механизмов, на которых они работают.
 
