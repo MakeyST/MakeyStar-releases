@@ -31,8 +31,8 @@
 <g class="arrow"><path d="M0 -16 V12" stroke="url(#ig1)" stroke-width="4" stroke-linecap="round"/><path d="M-8 4 L0 14 L8 4" fill="none" stroke="url(#ig1)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
 </g>
 <text x="54" y="180" font-size="22" font-weight="700" fill="#EDEFF3">Flowseal 2.x</text>
-<text x="54" y="210" font-size="16" fill="#A3AAB8">Новые стратегии и совместимый движок</text>
-<text x="54" y="232" font-size="16" fill="#A3AAB8">Обновления последней версии</text>
+<text x="54" y="210" font-size="16" fill="#A3AAB8">Скачивается при первом переходе</text>
+<text x="54" y="232" font-size="16" fill="#A3AAB8">Свежий архив по кнопке «Обновить»</text>
 <path class="pk" d="M54 250 H606" stroke="#F0CF8E" stroke-width="3" stroke-linecap="round" style="animation-delay:0.0s"/>
 </g>
 
@@ -47,7 +47,7 @@
 </g>
 <text x="674" y="180" font-size="22" font-weight="700" fill="#EDEFF3">Выбор версии</text>
 <text x="674" y="210" font-size="16" fill="#A3AAB8">1.10.2 остаётся доступной</text>
-<text x="674" y="232" font-size="16" fill="#A3AAB8">Переключайтесь прямо на главной</text>
+<text x="674" y="232" font-size="16" fill="#A3AAB8">Дальше используется скачанная копия</text>
 <path class="pk" d="M674 250 H1226" stroke="#5BE39A" stroke-width="3" stroke-linecap="round" style="animation-delay:0.35s"/>
 </g>
 
