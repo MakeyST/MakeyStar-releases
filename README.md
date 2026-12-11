@@ -4,7 +4,7 @@
 
 <br><br>
 
-<a href="https://github.com/MakeyST/MakeyStar-releases/releases/latest"><img src="https://img.shields.io/github/v/release/MakeyST/MakeyStar-releases?style=for-the-badge&color=E8C27A&label=version" alt="Версия"></a>
+<a href="https://github.com/MakeyST/MakeyStar-releases/releases/latest"><img src="https://img.shields.io/badge/Windows-5.1.0-E8C27A?style=for-the-badge" alt="Windows 5.1.0"></a>
 <a href="https://github.com/MakeyST/MakeyStar-releases/releases"><img src="https://img.shields.io/github/downloads/MakeyST/MakeyStar-releases/total?style=for-the-badge&color=C9A877&label=downloads" alt="Скачивания"></a>
 <a href="https://www.virustotal.com/gui/file/b80190af130bf228411fa23f868857428130f1669cc94f780dcdca4d43045216"><img src="https://img.shields.io/badge/VirusTotal-SHA256-A3AAB8?style=for-the-badge&logo=virustotal&logoColor=white" alt="VirusTotal"></a>
 <a href="https://t.me/+vHof0DrTv8thYTky"><img src="https://img.shields.io/badge/Telegram-канал-2AABEE?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram-канал"></a>
@@ -17,7 +17,7 @@
 <a href="https://github.com/MakeyST/MakeyStar-releases/releases/latest/download/MakeyStar.exe"><img src="https://img.shields.io/badge/DOWNLOAD-MakeyStar.exe-8B6CFF?style=for-the-badge&logo=windows&logoColor=white" height="44" alt="Скачать MakeyStar.exe для Windows"></a>
 <a href="https://github.com/MakeyST/MakeyStar-releases/releases/download/v5.1.0/MakeyStar.dmg"><img src="https://img.shields.io/badge/DOWNLOAD-MakeyStar.dmg-3A3F4A?style=for-the-badge&logo=apple&logoColor=white" height="44" alt="Скачать MakeyStar.dmg для macOS"></a>
 
-**[Скачать для Windows](https://github.com/MakeyST/MakeyStar-releases/releases/latest/download/MakeyStar.exe)** · **[Скачать для Mac](https://github.com/MakeyST/MakeyStar-releases/releases/download/v5.1.0/MakeyStar.dmg)** ([как ставить](#mac)) · [Все выпуски](https://github.com/MakeyST/MakeyStar-releases/releases) · [Что нового](https://github.com/MakeyST/MakeyStar-releases/releases/latest) · [Telegram-канал](https://t.me/+vHof0DrTv8thYTky)
+**[Скачать Windows 5.1.0](https://github.com/MakeyST/MakeyStar-releases/releases/download/v5.1.0/MakeyStar.exe)** · **[Скачать для Mac](https://github.com/MakeyST/MakeyStar-releases/releases/download/v5.1.0/MakeyStar.dmg)** ([как ставить](#mac)) · [Все выпуски](https://github.com/MakeyST/MakeyStar-releases/releases) · [Что нового](https://github.com/MakeyST/MakeyStar-releases/releases/latest) · [Telegram-канал](https://t.me/+vHof0DrTv8thYTky)
 
 Бесплатная программа для **Windows и macOS**, которая возвращает нормальную работу **Discord, YouTube, сайтов и онлайн-игр**,
 когда провайдер замедляет или режет соединение. Один файл — всё скачивает, настраивает и обновляет сам.
@@ -33,7 +33,7 @@
 > Подробнее — в разделе [«Права автора и защита от копий»](#rights).
 
 <a id="new"></a>
-<img src="assets/h-new.svg" width="100%" alt="Что нового в 5.1.0">
+<img src="assets/h-new-5.1.0.svg" width="100%" alt="Что нового в 5.1.0">
 
 - **Полярная звезда.** Космическая сцена на главной, новый круглый знак, обновлённая заставка и мини-окно из трея.
 - **Конструктор в настройках.** До 10 своих тем, четыре готовых пресета, пять стилей кнопок и переключателей, свой фон, прозрачность меню, встроенная палитра и размещение объектов на главной.
